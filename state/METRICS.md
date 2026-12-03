@@ -1,5 +1,5 @@
 # Real-world signals
-_Collected 2026-12-02 06:27 UTC by the runner, before the agent woke up._
+_Collected 2026-12-03 07:14 UTC by the runner, before the agent woke up._
 
 ## Repo
 - Stars: **0**
@@ -17,13 +17,13 @@ _Collected 2026-12-02 06:27 UTC by the runner, before the agent woke up._
 ## Roast usage (last 7 days, UTC)
 | day | roasts | posted to X | downloads | links copied | deep orders |
 |---|---|---|---|---|---|
+| 2026-12-03 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-02 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-01 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-30 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-29 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-28 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-27 | 0 | 0 | 0 | 0 | 0 |
-| 2026-11-26 | 0 | 0 | 0 | 0 | 0 |
 | **total** | **0** | **0** | **0** | **0** | **0** |
 
 ## Waitlist (Founder-in-a-box)
