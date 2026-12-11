@@ -200,3 +200,4 @@ _Older entries (before 2026-10-31): state/LOG-HISTORY.md._
 2026-12-09T23:50:52Z  cycle rc=1 cost=$0  log=logs/cycle-20261209T235051Z.json
 2026-12-10T22:38:43Z  daily-article rc=1  log=logs/article-20261210T223841Z.json
 2026-12-11T02:15:00Z  cycle rc=1 cost=$0  log=logs/cycle-20261211T021458Z.json
+2026-12-11T23:26:53Z  daily-article rc=1  log=logs/article-20261211T232651Z.json
